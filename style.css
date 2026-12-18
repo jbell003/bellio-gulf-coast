@@ -158,3 +158,12 @@ section{padding:72px 0}
 .thanks-in a{color:var(--sand2)}
 .menu a[aria-current="page"]{color:var(--teal-d)}
 .navy a.order-cta{color:var(--sand2);font-weight:600}
+
+/* AI consulting */
+.ai-consult{margin-bottom:26px}
+@media(min-width:620px){.ai-consult{grid-template-columns:repeat(2,1fr)}}
+.consult-cta{padding:24px;border-radius:var(--r);background:var(--white);border:1px dashed var(--teal);box-shadow:var(--shadow)}
+.consult-cta p{margin:0 0 16px}
+.consult-btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn-outline{background:transparent;color:var(--teal-d);border-color:var(--teal)}
+.btn-outline:hover{background:rgba(27,163,163,.1);border-color:var(--teal-d)}

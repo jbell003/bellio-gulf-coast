@@ -35,8 +35,10 @@
     <button class="menu-btn" aria-expanded="false" aria-controls="menu" aria-label="Open menu"><span></span><span></span><span></span></button>
     <nav id="menu" class="menu" aria-label="Main">
       <a href="index.html#services">Services</a>
+      <a href="index.html#packages">Packages</a>
       <a href="index.html#how">How It Works</a>
       <a href="index.html#who">Who It's For</a>
+      <a href="index.html#faq">FAQ</a>
       <a class="btn btn-sm" href="#inquiry" aria-current="page">Free Intro</a>
     </nav>
   </div>
@@ -65,14 +67,21 @@
         <li>Marketing &amp; Content Kits</li>
         <li>Hands-On Owner &amp; Staff Training</li>
       </ul>
-      <p class="sub">Not sure which fits? Pick "Free 15-minute intro" or "not sure yet" and we will talk it through.</p>
+      <h3 class="side-h3">Packages &amp; starting prices</h3>
+      <ul class="check dark-check">
+        <li>Review &amp; Reply Bot, $299 setup</li>
+        <li>24/7 Website FAQ &amp; Lead Bot, $499 setup</li>
+        <li>Lead &amp; Follow-Up Task Bot, $699 setup</li>
+        <li>Local Business AI Starter Bundle, $999 setup</li>
+      </ul>
+      <p class="sub">Not sure which fits? Pick "Free 15-minute intro (not sure yet)" and we will talk it through. Every project gets a written quote before work begins.</p>
       <ul class="info info-dark">
         <li><span>Email</span><a href="mailto:belljonathan45@gmail.com">belljonathan45@gmail.com</a></li>
         <li><span>X</span><a href="https://x.com/BellioGulfCoast" target="_blank" rel="noopener">@BellioGulfCoast</a></li>
       </ul>
-      <p class="fine"><a href="index.html#services">See all services</a></p>
+      <p class="fine"><a href="index.html#packages">See packages &amp; prices</a></p>
     </div>
-    <form class="form" id="inquiry-form" action="https://formsubmit.co/belljonathan45@gmail.com" method="POST">
+    <form class="form" id="order-form" action="https://formsubmit.co/belljonathan45@gmail.com" method="POST">
         <input type="hidden" name="_subject" value="New Bellio Gulf Coast free intro request">
         <input type="hidden" name="_next" value="https://belliogulfcoast.com/thanks.html">
         <input type="hidden" name="_captcha" value="true">
@@ -82,13 +91,16 @@
         <label>Business name<input name="business" type="text" autocomplete="organization"></label>
         <label>Email<input name="email" type="email" autocomplete="email" required></label>
         <label>I'm interested in
-          <select name="interest">
-            <option>Free 15-minute intro</option>
+          <select name="interest" id="interest">
+            <option value="Free 15-minute intro (not sure yet)" selected>Free 15-minute intro (not sure yet)</option>
+            <option value="Review &amp; Reply Bot ($299 setup)" data-package="review-reply-bot">Review &amp; Reply Bot ($299 setup)</option>
+            <option value="24/7 Website FAQ &amp; Lead Bot ($499 setup)" data-package="faq-lead-bot">24/7 Website FAQ &amp; Lead Bot ($499 setup)</option>
+            <option value="Lead &amp; Follow-Up Task Bot ($699 setup)" data-package="lead-follow-up-bot">Lead &amp; Follow-Up Task Bot ($699 setup)</option>
+            <option value="Local Business AI Starter Bundle ($999 setup)" data-package="starter-bundle">Local Business AI Starter Bundle ($999 setup)</option>
             <option>Workflow &amp; Time-Saver Audit</option>
             <option>Customer Reply &amp; Review Systems</option>
             <option>Marketing &amp; Content Kits</option>
             <option>Hands-On Owner &amp; Staff Training</option>
-            <option>AI Consulting (not sure yet)</option>
             <option>Something else</option>
           </select>
         </label>
@@ -104,7 +116,7 @@
 <footer class="foot">
   <div class="wrap foot-in">
     <p><strong>Bellio Gulf Coast</strong><br>Local AI consulting in Panama City, FL</p>
-    <p class="foot-links"><a href="index.html#services">Services</a> <a href="index.html#how">How It Works</a> <a href="index.html#who">Who It's For</a> <a href="order.html">Free Intro</a> <a href="https://x.com/BellioGulfCoast" target="_blank" rel="noopener">X</a></p>
+    <p class="foot-links"><a href="index.html#services">Services</a> <a href="index.html#packages">Packages</a> <a href="index.html#faq">FAQ</a> <a href="index.html#how">How It Works</a> <a href="index.html#who">Who It's For</a> <a href="order.html">Free Intro</a> <a href="https://x.com/BellioGulfCoast" target="_blank" rel="noopener">X</a></p>
     <p class="fine light">&copy; 2026 Bellio Gulf Coast. All rights reserved.</p>
   </div>
 </footer>
